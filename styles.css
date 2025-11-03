@@ -1,0 +1,93 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #f0faff;
+  color: #00334d;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: linear-gradient(135deg, #0099cc, #33ccff);
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 20px;
+}
+
+section {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 20px;
+  margin: 15px;
+  width: 350px;
+}
+
+h2 {
+  color: #006080;
+  border-bottom: 2px solid #33ccff;
+  padding-bottom: 5px;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin: 6px 0;
+  border-radius: 8px;
+  border: 1px solid #b3e0ff;
+  font-size: 14px;
+}
+
+button {
+  background-color: #33ccff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px;
+  width: 100%;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #0099cc;
+}
+
+#resultados {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #004466;
+}
+
+.boton-nuevo {
+  background-color: #00b7ff;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 15px;
+  margin-top: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.boton-nuevo:hover {
+  background-color: #0094cc;
+}
+
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #cceeff;
+  margin-top: 20px;
+  font-size: 14px;
+}
